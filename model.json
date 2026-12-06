@@ -1,0 +1,9 @@
+{
+ "features": ["g3", "g7", "slope14", "accel", "spike", "peak_pos", "fav_ratio", "session", "log_days", "need", "rel_g3", "vol", "log_level", "young_ratio", "g1"],
+ "squared": ["log_level", "need", "g3", "fav_ratio", "session"],
+ "ranked": ["g3", "g7", "slope14", "spike", "fav_ratio", "session", "log_level", "need", "vol", "young_ratio"],
+ "coef": [17.94469219, 0.03374112, 19.14647163, -0.75691725, -0.54250403, -0.39331669, 228.56975438, -0.68433193, -1.18909848, -0.26474004, -16.31049847, -5.50151836, 0.12394049, 0.29020144, 0.50678548, -0.11568345, 0.13183108, -0.00129776, -972.9380793, 0.00937309, 1.38117402, -6.8718806, 9.88706799, -1.40318961, -8.75250724, 11.83773745, 4.10568149, -11.72961663, -2.66258798, -1.40852221],
+ "intercept": 3.30083514,
+ "week": {"none_med_slope_below": -0.01, "quiet_frac_up_below": 0.55, "normal_frac_up_below": 0.78, "picks": {"none": 0, "quiet": 3, "normal": 5, "viral": 10}},
+ "rules": {"breakout_visits": 100000, "eligible_below": 25000, "max_picks": 10}
+}
